@@ -1,0 +1,10 @@
+/* src/index.css */
+
+@import "tailwindcss";
+
+/* These are your global base styles, applied correctly */
+@layer base {
+  body {
+    @apply bg-gray-50 dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 antialiased;
+  }
+}
